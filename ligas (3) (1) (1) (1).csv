@@ -1,0 +1,35 @@
+id;nome;pais;tipo
+BRA;Brasileirão Betano;BRA;nacional
+ARG;Liga Profesional;ARG;nacional
+BOL;Liga 1XBET.TV;BOL;nacional
+PAR;Copa de Primera;PAR;nacional
+CHI;Liga de Primera;CHI;nacional
+URU;Liga AUF Uruguaya;URU;nacional
+COL;Liga BetPlay;COL;nacional
+PER;Liga 1;PER;nacional
+EQU;LigaPro Serie A;EQU;nacional
+VEN;Liga FUTVE;VEN;nacional
+lib;CONMEBOL Libertadores;CON;continental
+sul;CONMEBOL Sul-Americana;CON;continental
+rec;CONMEBOL Recopa;CON;continental
+ING;Premier League;ING;nacional
+ESP;La Liga;ESP;nacional
+ITA;Serie A;ITA;nacional
+ALE;Bundesliga;ALE;nacional
+FRA;Ligue 1;FRA;nacional
+POR;Primeira Liga;POR;nacional
+HOL;Eredivisie;HOL;nacional
+BEL;Pro League;BEL;nacional
+TUR;Süper Lig;TUR;nacional
+ESC;Premiership;ESC;nacional
+AUT;Bundesliga;AUT;nacional
+SUI;Super League;SUI;nacional
+DIN;Superliga;DIN;nacional
+NOR;Eliteserien;NOR;nacional
+GRE;Super League;GRE;nacional
+UCR;Premier Liga;UCR;nacional
+TCH;První liga;TCH;nacional
+CRO;HNL;CRO;nacional
+POL;Ekstraklasa;POL;nacional
+SUE;Allsvenskan;SUE;nacional
+ROM;Liga I;ROM;nacional
