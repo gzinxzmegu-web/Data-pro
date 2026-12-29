@@ -1,0 +1,94 @@
+id;nome;pais;tipo
+BRA;Brasileirão Betano;BRA;nacional
+ARG;Liga Profesional;ARG;nacional
+BOL;Liga 1XBET.TV;BOL;nacional
+PAR;Copa de Primera;PAR;nacional
+CHI;Liga de Primera;CHI;nacional
+URU;Liga AUF Uruguaya;URU;nacional
+COL;Liga BetPlay;COL;nacional
+PER;Liga 1;PER;nacional
+EQU;LigaPro Serie A;EQU;nacional
+VEN;Liga FUTVE;VEN;nacional
+lib;CONMEBOL Libertadores;CON;continental
+sul;CONMEBOL Sul-Americana;CON;continental
+rec;CONMEBOL Recopa;CON;continental
+ING;Premier League;ING;nacional
+ESP;La Liga;ESP;nacional
+ITA;Serie A;ITA;nacional
+ALE;Bundesliga;ALE;nacional
+FRA;Ligue 1;FRA;nacional
+POR;Primeira Liga;POR;nacional
+HOL;Eredivisie;HOL;nacional
+BEL;Pro League;BEL;nacional
+TUR;Süper Lig;TUR;nacional
+ESC;Premiership;ESC;nacional
+AUT;Bundesliga;AUT;nacional
+SUI;Super League;SUI;nacional
+DIN;Superliga;DIN;nacional
+NOR;Eliteserien;NOR;nacional
+GRE;Super League;GRE;nacional
+UCR;Premier Liga;UCR;nacional
+TCH;První liga;TCH;nacional
+CRO;HNL;CRO;nacional
+POL;Ekstraklasa;POL;nacional
+SUE;Allsvenskan;SUE;nacional
+ROM;Liga I;ROM;nacional
+SER;SuperLiga;SER;nacional
+uc;UEFA Champions League;UEFA;continental
+ue;UEFA Europa League;UEFA;continental
+uf;UEFA Conference League;UEFA;continental
+us;UEFA Super Cup;UEFA;continental
+BRAc;Copa do Brasil;BRA;copa
+BRAs;Supercopa Rei;BRA;supercopa
+ARGc;Copa Argentina;ARG;copa
+ARGs;Supercopa Argentina;ARG;supercopa
+BOLc;Copa Bolivia;BOL;copa
+BOLs;Supercopa de Bolivia;BOL;supercopa
+PARc;Copa Paraguay;PAR;copa
+PARs;Supercopa Paraguay;PAR;supercopa
+CHIc;Copa Chile;CHI;copa
+CHIs;Supercopa de Chile;CHI;supercopa
+URUc;Copa Uruguay;URU;copa
+URUs;Supercopa Uruguaya;URU;supercopa
+COLc;Copa Colombia;COL;copa
+COLs;Superliga de Colombia;COL;supercopa
+PERc;Copa del Perú;PER;copa
+PERs;Supercopa Peruana;PER;supercopa
+EQUc;Copa Ecuador;EQU;copa
+EQUs;Supercopa Ecuador;EQU;supercopa
+VENc;Copa Venezuela;VEN;copa
+VENs;Supercopa de Venezuela;VEN;supercopa
+INGc;FA Cup;ING;copa
+INGs;Community Shield;ING;supercopa
+ESPc;Copa del Rey;ESP;copa
+ESPs;Supercopa de España;ESP;supercopa
+ITAc;Coppa Italia;ITA;copa
+ITAs;Supercoppa Italiana;ITA;supercopa
+ALEc;DFB-Pokal;ALE;copa
+ALEs;Franz Beckenbauer Supercup;ALE;supercopa
+FRAc;Coupe de France;FRA;copa
+FRAs;Trophée des Champions;FRA;supercopa
+POLc;Puchar Polski;POL;copa
+POLs;Superpuchar Polski;POL;supercopa
+SUEc;Svenska Cupen;SUE;copa
+ROMc;Cupa României;ROM;copa
+ROMs;Supercupa României;ROM;supercopa
+PORc;Taça de Portugal;POR;copa
+PORs;Supertaça Cândido de Oliveira;POR;supercopa
+HOLc;KNVB Beker;HOL;copa
+HOLs;Johan Cruijff Schaal;HOL;supercopa
+BELc;Belgian Cup;BEL;copa
+BELs;Belgian Super Cup;BEL;supercopa
+TURc;Türkiye Kupası;TUR;copa
+TURs;TFF Süper Kupa;TUR;supercopa
+ESCc;Scottish Cup;ESC;copa
+AUTc;ÖFB-Cup;AUT;copa
+SUIc;Schweizer Cup;SUI;copa
+GREc;Greek Cup;GRE;copa
+GREs;Greek Super Cup;GRE;supercopa
+UCRc;Ukrainian Cup;UCR;copa
+TCHc;MOL Cup;TCH;copa
+DINc;DBU Pokalen;DIN;copa
+NORc;NM Cupen;NOR;copa
+CROc;Hrvatski Kup;CRO;copa
+SERc;Kup Srbije;SER;copa
